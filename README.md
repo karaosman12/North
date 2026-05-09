@@ -175,6 +175,7 @@ node server.js
 Çıktı
 text
 
+
 ╔══════════════════════════════════════╗
 ║     🏠 KOMUTA MERKEZİ SUNUCU        ║
 ╠══════════════════════════════════════╣
@@ -183,7 +184,10 @@ text
 ║  📋 Yedek: komuta-veri-yedek.json    ║
 ║  ⏹️  Durdurmak için: CTRL+C           ║
 ╚══════════════════════════════════════╝
-📁 Dosya Yapısı
+
+```
+
+## 📁 Dosya Yapısı
 text
 
 KomutaMerkezi/
@@ -208,7 +212,7 @@ CSS Custom Properties	Tema sistemi
 ⚡ Sıfır bağımlılık — npm install yok, node_modules yok.
 Sadece node server.js ve çalışıyor!
 
-🌐 API'ler
+## 🌐 API'ler
 API	Amaç	Key Gerekli?
 Open-Meteo	Hava durumu	❌
 Open-Meteo Geocoding	Şehir arama	❌
@@ -216,7 +220,7 @@ Spotify Embed	Müzik çalma	❌
 📸 Ekran Görüntüleri
 Ekran görüntüleri eklenecek
 
-🗺️ Yol Haritası
+## 🗺️ Yol Haritası
  PWA desteği (telefondan kullanım)
  Kanban board görünümü
  Harcama takibi
@@ -230,9 +234,9 @@ Ekran görüntüleri eklenecek
 <div align="center">
 Tasarım & Geliştirme
 
-🎨 Tasarımcı & Proje Sahibi: ALİ karaosman
+## 🎨 Tasarımcı & Proje Sahibi: ALİ karaosman
 
-🤖 AI Yardımcı: Claude (Anthropic) — Kodlama desteği
+## 🤖 AI Yardımcı: Claude (Anthropic) — Kodlama desteği
 
 Bu proje, tasarımcının vizyonu ve Claude AI'ın teknik desteğiyle
 birlikte geliştirilmiştir. Tüm tasarım kararları, özellik fikirleri
